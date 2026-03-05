@@ -3,6 +3,14 @@ version = "0.3.0"
 description = "Luau port of the run-in-roblox Rojo tool."
 authors = ["JaydonsFault"]
 license = "MIT"
+repository = "https://github.com/codjo3/run-in-roblox-lua"
+
+includes = [
+  "pesde.toml",
+  "README.md",
+  "LICENSE.txt",
+  "src/**/*.luau",
+]
 
 [target]
 environment = "lune"
@@ -10,6 +18,3 @@ bin = "src/main.luau"
 
 [indices]
 default = "https://github.com/pesde-pkg/index"
-
-[scripts]
-demo = "demo/run.sh"
