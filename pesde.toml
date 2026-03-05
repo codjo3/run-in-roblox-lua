@@ -1,0 +1,15 @@
+name = "codjo3/run_in_roblox"
+version = "0.3.0"
+description = "Luau port of the run-in-roblox Rojo tool."
+authors = ["JaydonsFault"]
+license = "MIT"
+
+[target]
+environment = "lune"
+bin = "src/main.luau"
+
+[indices]
+default = "https://github.com/pesde-pkg/index"
+
+[scripts]
+demo = "demo/run.sh"
